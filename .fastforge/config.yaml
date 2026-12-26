@@ -1,0 +1,8 @@
+project:
+  display_name: Quickstart egui
+  app_id: dev.fastforge.quickstart-egui
+  description: Quickstart template for building, packaging, and publishing egui / eframe (Rust) apps with Fastforge
+  homepage: https://fastforge.dev
+  icon: assets/icon.png
+  license: MIT
+  maintainer: Fastforge <team@fastforge.dev>
